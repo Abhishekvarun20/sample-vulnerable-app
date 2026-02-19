@@ -18,7 +18,7 @@ resource "aws_s3_bucket" "app_bucket" {
 }
 
 resource "aws_iam_policy" "app_policy" {
-  name        = "app-limited-access"  # Changed name to reflect limited access
+  name        = "app-restricted-access"  # Changed name to reflect restricted access
   description = "Policy used by instances with least privilege principle"
 
   policy = jsonencode({
